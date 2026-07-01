@@ -1,0 +1,94 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Team identity
+# ============================================================================
+team_name: "AI-Recruiter-Pro"
+
+primary_contact:
+  name: "Abhishek "
+  email: "your.email@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Your Name"
+    email: "your.email@example.com"
+    role: "Lead"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/redrob-ranker"
+# Clone the repo and follow instructions in README.md
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+# Hosted Streamlit app where the ranker can be tested interactively
+
+reproduce_command: "python rank.py"
+# Produces submission.csv from candidates.jsonl
+# Runtime: ~2-3 minutes on CPU (16GB RAM, no network needed)
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Development"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11+"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "GitHub Copilot"
+
+ai_usage_summary: |
+  Claude was used for architecture discussion and algorithm design.
+  GitHub Copilot was used for code autocomplete.
+  No candidate data was fed to any LLM. The ranking algorithm is
+  deterministic rule-based scoring with explicit reasoning generation.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Multi-dimensional scoring system analyzing 5 key factors:
+  
+  1. Skills Matching (30%): Extracts AI/ML core skills, evaluates proficiency
+     levels and endorsement quality. Higher weight for advanced-level skills
+     with strong community validation.
+  
+  2. Experience Relevance (30%): Evaluates years of experience, current role
+     fit, and career progression. Candidates with 5+ years in relevant roles
+     weighted higher.
+  
+  3. Education Quality (10%): Institution tier classification provides signal
+     for baseline competency and learning capacity.
+  
+  4. Engagement Signals (20%): Platform activity metrics (response rate,
+     profile views, endorsement momentum) indicate genuine interest and
+     professional reliability.
+  
+  5. Location & Availability (10%): Geographic considerations for role fit.
+  
+  Final score is weighted sum normalized to [0.0, 1.0]. Each candidate
+  receives explicit reasoning string explaining ranking decision.
+  
+  Runtime: ~2-3 minutes for 5000 candidates on 8-core CPU.
+  Fully deterministic — same input always produces same output.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: false
+  reproduction_tested: true

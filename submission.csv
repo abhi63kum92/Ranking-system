@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0002025,1,0.8100,Senior AI Engineer with 5.9 yrs; 4 AI core skills; response rate 0.00.
+CAND_0050876,2,0.8100,Applied ML Engineer with 6.0 yrs; 5 AI core skills; response rate 0.00.
+CAND_0081846,3,0.8100,Lead AI Engineer with 6.7 yrs; 5 AI core skills; response rate 0.00.
+CAND_0091254,4,0.8000,AI Research Engineer with 5.2 yrs; 6 AI core skills; response rate 0.00.
+CAND_0058517,5,0.7950,Computer Vision Engineer with 5.1 yrs; 7 AI core skills; response rate 0.00.
+CAND_0058688,6,0.7950,AI Engineer with 6.7 yrs; 2 AI core skills; response rate 0.00.
+CAND_0080372,7,0.7950,Computer Vision Engineer with 5.2 yrs; 4 AI core skills; response rate 0.00.
+CAND_0076412,8,0.7900,AI Research Engineer with 5.8 yrs; 4 AI core skills; response rate 0.00.
+CAND_0007411,9,0.7800,Senior Machine Learning Engineer with 8.0 yrs; 2 AI core skills; response rate 0.00.
+CAND_0008202,10,0.7800,Senior Software Engineer (ML) with 5.7 yrs; 4 AI core skills; response rate 0.00.
+CAND_0021729,11,0.7800,Junior ML Engineer with 3.5 yrs; 2 AI core skills; response rate 0.00.
+CAND_0030031,12,0.7800,AI Engineer with 5.7 yrs; 1 AI core skills; response rate 0.00.
+CAND_0039754,13,0.7800,Senior Applied Scientist with 16.2 yrs; 5 AI core skills; response rate 0.00.
+CAND_0058504,14,0.7800,Computer Vision Engineer with 4.8 yrs; 1 AI core skills; response rate 0.00.
+CAND_0078002,15,0.7800,Machine Learning Engineer with 6.3 yrs; 4 AI core skills; response rate 0.00.
+CAND_0086022,16,0.7800,Senior Applied Scientist with 5.3 yrs; 3 AI core skills; response rate 0.00.
+CAND_0020494,17,0.7750,AI Research Engineer with 5.9 yrs; 2 AI core skills; response rate 0.00.
+CAND_0016268,18,0.7700,Computer Vision Engineer with 3.6 yrs; 3 AI core skills; response rate 0.00.
+CAND_0080766,19,0.7700,Staff Machine Learning Engineer with 8.8 yrs; 5 AI core skills; response rate 0.00.
+CAND_0032515,20,0.7650,Machine Learning Engineer with 5.1 yrs; 4 AI core skills; response rate 0.00.
+CAND_0068351,21,0.7650,Lead AI Engineer with 6.4 yrs; 4 AI core skills; response rate 0.00.
+CAND_0008978,22,0.7600,Junior ML Engineer with 6.7 yrs; 6 AI core skills; response rate 0.00.
+CAND_0011263,23,0.7600,ML Engineer with 5.1 yrs; 3 AI core skills; response rate 0.00.
+CAND_0016163,24,0.7600,Applied ML Engineer with 6.7 yrs; 4 AI core skills; response rate 0.00.
+CAND_0016919,25,0.7600,Senior Data Engineer with 6.6 yrs; 2 AI core skills; response rate 0.00.
+CAND_0038949,26,0.7600,ML Engineer with 6.4 yrs; 2 AI core skills; response rate 0.00.
+CAND_0065878,27,0.7600,Senior Data Scientist with 7.8 yrs; 3 AI core skills; response rate 0.00.
+CAND_0074731,28,0.7600,Data Scientist with 6.6 yrs; 6 AI core skills; response rate 0.00.
+CAND_0077956,29,0.7600,Computer Vision Engineer with 6.4 yrs; 4 AI core skills; response rate 0.00.
+CAND_0091745,30,0.7600,Junior ML Engineer with 5.9 yrs; 4 AI core skills; response rate 0.00.
+CAND_0008297,31,0.7550,Computer Vision Engineer with 5.3 yrs; 1 AI core skills; response rate 0.00.
+CAND_0091899,32,0.7550,Senior Software Engineer (ML) with 5.8 yrs; 3 AI core skills; response rate 0.00.
+CAND_0002037,33,0.7500,ML Engineer with 5.5 yrs; 3 AI core skills; response rate 0.00.
+CAND_0003121,34,0.7500,Senior Data Engineer with 7.3 yrs; 0 AI core skills; response rate 0.00.
+CAND_0005260,35,0.7500,Senior NLP Engineer with 5.2 yrs; 4 AI core skills; response rate 0.00.
+CAND_0006567,36,0.7500,Senior AI Engineer with 7.9 yrs; 1 AI core skills; response rate 0.00.
+CAND_0008092,37,0.7500,Computer Vision Engineer with 4.8 yrs; 2 AI core skills; response rate 0.00.
+CAND_0010770,38,0.7500,Recommendation Systems Engineer with 15.2 yrs; 4 AI core skills; response rate 0.00.
+CAND_0015543,39,0.7500,ML Engineer with 3.1 yrs; 5 AI core skills; response rate 0.00.
+CAND_0015578,40,0.7500,AI Engineer with 5.4 yrs; 4 AI core skills; response rate 0.00.
+CAND_0020845,41,0.7500,AI Research Engineer with 7.0 yrs; 2 AI core skills; response rate 0.00.
+CAND_0025335,42,0.7500,Data Scientist with 6.6 yrs; 2 AI core skills; response rate 0.00.
+CAND_0027691,43,0.7500,NLP Engineer with 6.5 yrs; 3 AI core skills; response rate 0.00.
+CAND_0030193,44,0.7500,Computer Vision Engineer with 7.0 yrs; 1 AI core skills; response rate 0.00.
+CAND_0037980,45,0.7500,Senior Applied Scientist with 9.0 yrs; 1 AI core skills; response rate 0.00.
+CAND_0039332,46,0.7500,Analytics Engineer with 7.1 yrs; 0 AI core skills; response rate 0.00.
+CAND_0041568,47,0.7500,Search Engineer with 5.2 yrs; 2 AI core skills; response rate 0.00.
+CAND_0049538,48,0.7500,Applied ML Engineer with 5.8 yrs; 4 AI core skills; response rate 0.00.
+CAND_0052400,49,0.7500,Computer Vision Engineer with 3.6 yrs; 2 AI core skills; response rate 0.00.
+CAND_0053431,50,0.7500,ML Engineer with 6.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0059017,51,0.7500,AI Research Engineer with 6.8 yrs; 3 AI core skills; response rate 0.00.
+CAND_0061655,52,0.7500,Machine Learning Engineer with 4.6 yrs; 3 AI core skills; response rate 0.00.
+CAND_0063138,53,0.7500,Analytics Engineer with 7.2 yrs; 2 AI core skills; response rate 0.00.
+CAND_0082913,54,0.7500,Senior Software Engineer (ML) with 5.5 yrs; 4 AI core skills; response rate 0.00.
+CAND_0089470,55,0.7500,AI Research Engineer with 6.5 yrs; 2 AI core skills; response rate 0.00.
+CAND_0093547,56,0.7500,Senior Machine Learning Engineer with 2.9 yrs; 5 AI core skills; response rate 0.00.
+CAND_0098288,57,0.7500,Junior ML Engineer with 6.7 yrs; 3 AI core skills; response rate 0.00.
+CAND_0099401,58,0.7500,NLP Engineer with 7.7 yrs; 4 AI core skills; response rate 0.00.
+CAND_0001302,59,0.7450,Computer Vision Engineer with 5.8 yrs; 3 AI core skills; response rate 0.00.
+CAND_0001610,60,0.7450,Machine Learning Engineer with 3.0 yrs; 3 AI core skills; response rate 0.00.
+CAND_0040677,61,0.7450,AI Research Engineer with 4.2 yrs; 4 AI core skills; response rate 0.00.
+CAND_0052498,62,0.7450,ML Engineer with 4.7 yrs; 3 AI core skills; response rate 0.00.
+CAND_0064326,63,0.7450,Search Engineer with 7.6 yrs; 3 AI core skills; response rate 0.00.
+CAND_0075700,64,0.7450,Backend Engineer with 7.3 yrs; 3 AI core skills; response rate 0.00.
+CAND_0088025,65,0.7450,Staff Machine Learning Engineer with 8.6 yrs; 4 AI core skills; response rate 0.00.
+CAND_0015493,66,0.7400,Data Scientist with 6.4 yrs; 1 AI core skills; response rate 0.00.
+CAND_0020877,67,0.7400,Applied ML Engineer with 5.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0021491,68,0.7400,AI Research Engineer with 6.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0024466,69,0.7400,Search Engineer with 5.2 yrs; 2 AI core skills; response rate 0.00.
+CAND_0033861,70,0.7400,Senior NLP Engineer with 8.0 yrs; 5 AI core skills; response rate 0.00.
+CAND_0046525,71,0.7400,Senior Machine Learning Engineer with 6.1 yrs; 3 AI core skills; response rate 0.00.
+CAND_0049896,72,0.7400,Search Engineer with 7.3 yrs; 2 AI core skills; response rate 0.00.
+CAND_0052328,73,0.7400,Recommendation Systems Engineer with 6.5 yrs; 3 AI core skills; response rate 0.00.
+CAND_0060072,74,0.7400,Staff Machine Learning Engineer with 5.7 yrs; 3 AI core skills; response rate 0.00.
+CAND_0066035,75,0.7400,Data Scientist with 6.7 yrs; 3 AI core skills; response rate 0.00.
+CAND_0066791,76,0.7400,Senior Software Engineer (ML) with 5.6 yrs; 5 AI core skills; response rate 0.00.
+CAND_0067183,77,0.7400,ML Engineer with 6.1 yrs; 4 AI core skills; response rate 0.00.
+CAND_0081321,78,0.7400,Senior Software Engineer (ML) with 5.3 yrs; 4 AI core skills; response rate 0.00.
+CAND_0089381,79,0.7400,Computer Vision Engineer with 6.0 yrs; 3 AI core skills; response rate 0.00.
+CAND_0008425,80,0.7350,Senior NLP Engineer with 7.8 yrs; 2 AI core skills; response rate 0.00.
+CAND_0039131,81,0.7350,Senior Software Engineer with 7.1 yrs; 1 AI core skills; response rate 0.00.
+CAND_0043897,82,0.7350,Data Analyst with 6.9 yrs; 1 AI core skills; response rate 0.00.
+CAND_0076056,83,0.7350,Data Engineer with 6.1 yrs; 4 AI core skills; response rate 0.00.
+CAND_0087120,84,0.7350,Senior Software Engineer (ML) with 5.0 yrs; 2 AI core skills; response rate 0.00.
+CAND_0087494,85,0.7350,ML Engineer with 3.4 yrs; 0 AI core skills; response rate 0.00.
+CAND_0094292,86,0.7350,AI Specialist with 6.5 yrs; 2 AI core skills; response rate 0.00.
+CAND_0096655,87,0.7350,Junior ML Engineer with 5.9 yrs; 3 AI core skills; response rate 0.00.
+CAND_0056287,88,0.7334,Civil Engineer with 10.3 yrs; 1 AI core skills; response rate 0.00.
+CAND_0003791,89,0.7300,ML Engineer with 6.6 yrs; 3 AI core skills; response rate 0.00.
+CAND_0005538,90,0.7300,Senior AI Engineer with 5.9 yrs; 2 AI core skills; response rate 0.00.
+CAND_0013393,91,0.7300,ML Engineer with 5.3 yrs; 3 AI core skills; response rate 0.00.
+CAND_0014073,92,0.7300,Senior Software Engineer with 5.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0016657,93,0.7300,AI Research Engineer with 5.3 yrs; 1 AI core skills; response rate 0.00.
+CAND_0017590,94,0.7300,AI Research Engineer with 5.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0017722,95,0.7300,Data Scientist with 5.7 yrs; 3 AI core skills; response rate 0.00.
+CAND_0026716,96,0.7300,Computer Vision Engineer with 5.6 yrs; 3 AI core skills; response rate 0.00.
+CAND_0026942,97,0.7300,Junior ML Engineer with 6.0 yrs; 5 AI core skills; response rate 0.00.
+CAND_0029367,98,0.7300,Senior Data Scientist with 5.7 yrs; 4 AI core skills; response rate 0.00.
+CAND_0034529,99,0.7300,Computer Vision Engineer with 6.1 yrs; 2 AI core skills; response rate 0.00.
+CAND_0037534,100,0.7300,Senior Data Engineer with 7.5 yrs; 1 AI core skills; response rate 0.00.
